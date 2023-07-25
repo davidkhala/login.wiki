@@ -1,1 +1,0 @@
-https://learn.microsoft.com/en-us/windows-server/identity/active-directory-federation-services
