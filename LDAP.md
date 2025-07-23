@@ -1,1 +1,1 @@
-# Lightweight Directory Access Protocol
+# Lightweight Directory Access Protocol (legacy)
