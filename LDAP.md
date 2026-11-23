@@ -2,6 +2,6 @@
 
 ## Vendors
 - Microsoft Active Directory (ad)
-- Red Hat Directory Server (rhds)
+- [Red Hat Directory Server (rhds)](https://github.com/davidkhala/redhat/wiki/rhds)
 - IBM tivoli
 - NetIQ eDirectory
