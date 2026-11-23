@@ -1,7 +1,7 @@
 # Lightweight Directory Access Protocol (legacy)
 
 ## Vendors
-- ad
-- rhds
-- tivoli
-- edirectory
+- Microsoft Active Directory (ad)
+- Red Hat Directory Server (rhds)
+- IBM tivoli
+- NetIQ eDirectory
